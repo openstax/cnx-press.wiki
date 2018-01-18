@@ -45,3 +45,21 @@ services:
 Note, the `y__cnx_slim_...` in the mounted file name. This ensures the `initdb.sh` script in the cnx-db container is run alphabetically before the dump file.
 
 You'll want to start up the `db` service before other services, because the load does take a little while. You can do that via `docker-compose up db` or (M. Mulich prefers) `docker-compose up -d db && docker-compose logs db`.
+
+If you are in need to loading a new slim dump, see [the maintenance section](#maintenanc-of-your-environment).
+
+### <a name="maintenanc-of-your-environment"></a>Maintenance of your environment
+
+If you are using the slim dump or just running a lot of one of services (e.g. `docker-compose run web bin/fiddle`), you're going to end up with a lot of orphaned containers and volumes that will eat up your system space.
+
+#### One of runs should auto remove
+
+Recommendation: Any time you use `docker-compose run ...`, make sure you also use the `--rm` option, which will automatically remove the container on exit.
+
+#### Maintaining your slim dump database
+
+TODO: place holders...
+ - why? because the data changes over time
+ - how?
+   - cleanup: `docker-compose stop db && docker-compose rm -f db && docker volume prune -f`
+   - start as if from a new service: `docker-compose up db`
