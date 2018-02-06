@@ -92,15 +92,17 @@ Update Nebuchadnezzar::
 
     $ pip install --upgrade nebuchadnezzar
 
-Let's try publishing a collection::
+Let's try publishing a collection:
 
+    ```
     $ export COL=col11629
     $ neb get $COL
     $ cd $COL
+    ```
 
 At this point you should modify the content. For example, remove all the modules except one and change some keywordsthe keywords.
 
-Now publish it::
+Now publish it:
 
     $ XXX_HOST=$(docker-machine ip) neb publish . "hello world"
 
