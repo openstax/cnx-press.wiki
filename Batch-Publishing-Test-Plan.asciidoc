@@ -104,6 +104,14 @@ At this point you should modify the content. For example, remove all the modules
 
 Now publish it:
 
-    $ XXX_HOST=$(docker-machine ip) neb publish . "hello world"
+```
+$ XXX_HOST=$(docker-machine ip) XXX_SCHEME=http neb publish . "hello world"
+```
+
+There are three environment variables for setting the host, scheme and publisher. These temporary variables will be removed in future changes. Those variables and their defaults are as follows:
+
+- `XXX_HOST`: cnx.org
+- `XXX_SCHEME`: https
+- `XXX_PUBLISHER`: OpenStaxCollege
 
 And that's the end of the story for now. Stay tuned for the next episode!
