@@ -26,7 +26,7 @@
      $ git clone git@github.com:Connexions/cnx-press
      $ cd cnx-press
 
-1. Get some data (see also [How To: Get a slim database dump](https://github.com/Connexions/devops/wiki/How-To:-Get-a-Slim-Database-Dump)):
+1. Get some data. See also [How To: Get a slim database dump](https://github.com/Connexions/devops/wiki/How-To:-Get-a-Slim-Database-Dump):
 
     $ ssh backup2.cnx.org 'ls /var/backups/cnx_slim_dump.*.sql.gz'
     /var/backups/cnx_slim_dump.2018-01-19.sql.gz
