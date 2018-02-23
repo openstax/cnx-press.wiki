@@ -88,9 +88,10 @@
 
 ## Testing
 
-Update Nebuchadnezzar::
-
-    $ pip install --upgrade nebuchadnezzar
+Install Nebuchadnezzar and all of it's dependencies:
+```sh
+$ curl -L https://raw.githubusercontent.com/openstax/setup-openstax-machine/master/bin/setup.sh | bash
+```
 
 Let's try publishing a collection:
 
