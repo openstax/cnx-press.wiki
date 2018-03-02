@@ -90,7 +90,7 @@
 
 Install Nebuchadnezzar and all of it's dependencies:
 ```sh
-$ curl -L https://raw.githubusercontent.com/openstax/setup-openstax-machine/master/bin/setup.sh | bash
+$ bash <(curl -s https://raw.githubusercontent.com/openstax/setup-openstax-machine/master/bin/setup.sh)
 ```
 
 Let's try publishing a collection:
